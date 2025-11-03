@@ -1,19 +1,14 @@
 {
-  "type": "module",
   "name": "maus-nft-bot",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "start": "node bot.js"
+  "description": "Discord bot that listens to XRPL NFT mints.",
+  "main": "bot.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node bot.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "discord.js": "^14.24.2",
-    "node-fetch": "^3.3.2",
-    "xrpl": "^4.4.2"
+    "discord.js": "^14.15.3",
+    "xrpl": "^2.14.0",
+    "dotenv": "^16.4.5"
   }
 }
